@@ -13,7 +13,10 @@ Als je wilt scrollen door de verschillende treinreizen die op verschillende tijd
 3. Wil je bijvoorbeeld hulp van de NS om de geleidelijn te vinden op het station waar je reis begint, dan moet je helaas flink gaan zoeken. Het is voor mensen met een beperking erg moeilijk om deze optie te vinden en ook bij de reisinformatie, wordt belangrijke informatie niet goed 'gehighlight'. Hieronder een voorbeeld:<br>
 ![treinreis](https://user-images.githubusercontent.com/112861033/197501444-44b12da0-2033-4b40-948f-91ae7f0f8c5f.jpg)
 
-
 ### Goede uitkomsten
 Op de hoofdpagina van de NS, sprong er eigenlijk maar 1 ding naar buiten, wat gebruikersvriendelijk was aan de website. En dat was de navigatie. Wanneer je met tab door de pagina heen ging, werden de knoppen in de navigatie 'gehighlight' door een blauwe rand eromheen te doen. Nu moet ik eerlijk toegeven dat de lijn iets dikker mocht voor mensen die slechtziend zijn. Hieronder zal ik een voorbeeld plaatsen:<br>
 ![nav-ns](https://user-images.githubusercontent.com/112861033/197499353-96306330-8737-44d3-9f4c-82e963bfd6bb.jpg)
+
+## Handmatige test - screenreader
+### Problemen
+### Goede uitkomsten
