@@ -16,7 +16,3 @@ Als je wilt scrollen door de verschillende treinreizen die op verschillende tijd
 ### Goede uitkomsten
 Op de hoofdpagina van de NS, sprong er eigenlijk maar 1 ding naar buiten, wat gebruikersvriendelijk was aan de website. En dat was de navigatie. Wanneer je met tab door de pagina heen ging, werden de knoppen in de navigatie 'gehighlight' door een blauwe rand eromheen te doen. Nu moet ik eerlijk toegeven dat de lijn iets dikker mocht voor mensen die slechtziend zijn. Hieronder zal ik een voorbeeld plaatsen:<br>
 ![nav-ns](https://user-images.githubusercontent.com/112861033/197499353-96306330-8737-44d3-9f4c-82e963bfd6bb.jpg)
-
-## Handmatige test - screenreader
-### Problemen
-### Goede uitkomsten
