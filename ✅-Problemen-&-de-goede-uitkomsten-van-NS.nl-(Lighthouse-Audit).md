@@ -1,4 +1,3 @@
-## Lighthouse Audit
 ### Problemen
 ![Score-NS](https://user-images.githubusercontent.com/112861033/197477493-570a9f3c-0cc5-4a36-883e-0e23ae5c7c2c.jpg)
 
