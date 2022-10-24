@@ -1,4 +1,3 @@
-## Handmatige test - keyboard
 ### Problemen
 1. **De reisopties**<br>
 De reisopties zijn enkele knoppen die je gebruikt om bijvoorbeeld het vertrek of aankomst van je reis in te vullen, of de datum te kiezen van je geplande reis. Helaas heeft de NS er niet voor gezorgd dat deze knoppen, zoals bij de navigatie, 'gehighlight' zijn. Dat maakt het dus erg onduidelijk voor slechtziende gebruikers. Hieronder een voorbeeld:<br>
