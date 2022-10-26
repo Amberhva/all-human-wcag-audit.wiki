@@ -6,4 +6,3 @@
 
 ### Goede uitkomsten
 1. Er is gebruik gemaakt van een h1-h6 hiërarchie op de website van de NS. Als je op een titel klikt hoor je bijvoorbeeld "kop 1".
-2. 
